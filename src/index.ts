@@ -1,1 +1,1 @@
-export { greeting } from './greeting.js'
+export { greeting, addition } from './greeting.js'
