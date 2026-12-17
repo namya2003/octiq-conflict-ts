@@ -1,5 +1,5 @@
 export function greeting(name: string): string {
-  return `heya, ${name}`
+  return `upstream-conflict, ${name}`
 }
 
 export function addition(a: number, b: number): number {
